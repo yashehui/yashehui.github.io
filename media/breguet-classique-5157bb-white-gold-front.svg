@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" width="800" height="960">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#ECE7DF" />
+    </radialGradient>
+    <filter id="shadow" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#191714" flood-opacity="0.14" />
+    </filter>
+  </defs>
+  <rect width="800" height="960" fill="url(#bg)" />
+  <g filter="url(#shadow)">
+      <rect x="332" y="90" width="136" height="630" rx="8" fill="#1F2D45" />
+      <circle cx="400" cy="395" r="172" fill="#DFE3E8" stroke="#9BA2AD" stroke-width="4" />
+      <circle cx="400" cy="395" r="144" fill="#F4F2EC" stroke="#9BA2AD" stroke-width="1.5" />
+      <circle cx="582" cy="395" r="13" fill="#DFE3E8" stroke="#9BA2AD" stroke-width="3" />
+      
+    </g>
+  
+      <text x="400" y="294" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#252320">XII</text>
+      <text x="488" y="403" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#252320">III</text>
+      <text x="400" y="509" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#252320">VI</text>
+      <text x="312" y="403" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#252320">IX</text>
+    
+  
+  <text x="400" y="344" text-anchor="middle" font-family="Georgia, serif" font-size="14" letter-spacing="4" fill="#252320" opacity="0.9">BREGUET</text>
+  <line x1="400" y1="395" x2="352" y2="347" stroke="#193C78" stroke-width="5" stroke-linecap="round" />
+  <line x1="400" y1="395" x2="468" y2="328" stroke="#193C78" stroke-width="3.5" stroke-linecap="round" />
+  <circle cx="400" cy="395" r="7" fill="#193C78" />
+  <text x="400" y="806" text-anchor="middle" font-family="Georgia, serif" font-size="15" letter-spacing="5" fill="#8F6F42">BREGUET</text>
+  <text x="400" y="842" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#1C1A17">Classique Ultra-Thin 5157 18K White Gold</text>
+  <text x="400" y="874" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" letter-spacing="2" fill="#857E73">REF. 5157BB/11/9V6 · 2017</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" width="800" height="960">
+  <defs>
+    <radialGradient id="cbg" cx="50%" cy="44%" r="68%">
+      <stop offset="0%" stop-color="#F7F4EE" />
+      <stop offset="100%" stop-color="#E4DDD2" />
+    </radialGradient>
+    <pattern id="stripes" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+      <line x1="0" y1="0" x2="0" y2="24" stroke="#C7C1B6" stroke-width="1.2" opacity="0.55" />
+    </pattern>
+  </defs>
+  <rect width="800" height="960" fill="url(#cbg)" />
+  <circle cx="400" cy="430" r="225" fill="#DCE0E5" stroke="#9DA4AE" stroke-width="6" />
+  <circle cx="400" cy="430" r="192" fill="#DCD8CF" stroke="#9B9488" stroke-width="2" />
+  <circle cx="400" cy="430" r="190" fill="url(#stripes)" />
+  <path d="M232,430 A168,168 0 0,1 568,430 Z" fill="#C9A46B" opacity="0.88" stroke="#8C6A36" stroke-width="2" />
+  <circle cx="400" cy="430" r="34" fill="#B59158" stroke="#6E5228" stroke-width="2" />
+  <circle cx="325" cy="495" r="44" fill="#D4AF37" fill-opacity="0.22" stroke="#B28B42" stroke-width="3" />
+  <circle cx="325" cy="495" r="8" fill="#B8294B" />
+  <circle cx="465" cy="492" r="7" fill="#B8294B" />
+  <circle cx="410" cy="542" r="6" fill="#B8294B" />
+  <circle cx="290" cy="432" r="5" fill="#2A4C82" />
+  <circle cx="512" cy="432" r="5" fill="#2A4C82" />
+  <text x="400" y="348" text-anchor="middle" font-family="Georgia, serif" font-size="14" letter-spacing="4" fill="#4E3B1D">ROLEX</text>
+  <text x="400" y="376" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" letter-spacing="2" fill="#5D4724">CALIBRE 3235</text>
+  <text x="400" y="775" text-anchor="middle" font-family="Georgia, serif" font-size="15" letter-spacing="5" fill="#8F6F42">MOVEMENT &amp; AUTHENTICATION DOSSIER</text>
+  <text x="400" y="812" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#1C1A17">Calibre 3235</text>
+  <text x="400" y="844" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" letter-spacing="2" fill="#7D766B">REF. 126234 · INSPECTED &amp; REGULATED</text>
+</svg>
