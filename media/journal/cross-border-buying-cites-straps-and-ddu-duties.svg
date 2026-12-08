@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="jbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1613" />
+      <stop offset="100%" stop-color="#141210" />
+    </linearGradient>
+    <radialGradient id="glow" cx="76%" cy="34%" r="52%">
+      <stop offset="0%" stop-color="#B0775F" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#B0775F" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#jbg)" />
+  <rect width="1200" height="750" fill="url(#glow)" />
+  <rect x="44" y="44" width="1112" height="662" fill="none" stroke="#B0775F" stroke-opacity="0.35" stroke-width="1.5" />
+  <circle cx="910" cy="375" r="190" fill="none" stroke="#B0775F" stroke-opacity="0.22" stroke-width="1.5" />
+  <circle cx="910" cy="375" r="154" fill="none" stroke="#B0775F" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="4 6" />
+  <line x1="910" y1="375" x2="848" y2="305" stroke="#B0775F" stroke-width="4" stroke-linecap="round" opacity="0.72" />
+  <line x1="910" y1="375" x2="998" y2="292" stroke="#B0775F" stroke-width="2.5" stroke-linecap="round" opacity="0.88" />
+  <circle cx="910" cy="375" r="7" fill="#B0775F" />
+  <text x="96" y="140" font-family="system-ui, -apple-system, sans-serif" font-size="16" letter-spacing="5" fill="#B0775F">BUYING GUIDE · LOGISTICS 08</text>
+  <line x1="96" y1="168" x2="210" y2="168" stroke="#B0775F" stroke-width="1.5" opacity="0.7" />
+  <text x="96" y="290" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-style="italic" fill="#F7F3EA">Cross-Border Watch Buying:</text>
+  <text x="96" y="356" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-style="italic" fill="#F7F3EA">CITES Straps &amp; DDU Duties</text>
+  <text x="96" y="422" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-style="italic" fill="#F7F3EA">Explained</text>
+  <text x="96" y="635" font-family="system-ui, -apple-system, sans-serif" font-size="15" letter-spacing="4" fill="#B8B0A2">ATELIER HORLOGERIE · JOURNAL ARCHIVE</text>
+</svg>
