@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://yashehui.github.io/en/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://yashehui.github.io/en/" />
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://yashehui.github.io/zh/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://yashehui.github.io/en/" />
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://yashehui.github.io/en/watches/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://yashehui.github.io/en/watches/" />
@@ -29,7 +29,7 @@
   </url>
   <url>
     <loc>https://yashehui.github.io/zh/watches/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://yashehui.github.io/en/watches/" />
@@ -37,8 +37,62 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yashehui.github.io/en/watches/" />
   </url>
   <url>
+    <loc>https://yashehui.github.io/en/services/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yashehui.github.io/en/services/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yashehui.github.io/zh/services/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yashehui.github.io/en/services/" />
+  </url>
+  <url>
+    <loc>https://yashehui.github.io/zh/services/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yashehui.github.io/en/services/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yashehui.github.io/zh/services/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yashehui.github.io/en/services/" />
+  </url>
+  <url>
+    <loc>https://yashehui.github.io/en/journal/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yashehui.github.io/en/journal/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yashehui.github.io/zh/journal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yashehui.github.io/en/journal/" />
+  </url>
+  <url>
+    <loc>https://yashehui.github.io/zh/journal/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yashehui.github.io/en/journal/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yashehui.github.io/zh/journal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yashehui.github.io/en/journal/" />
+  </url>
+  <url>
+    <loc>https://yashehui.github.io/en/about/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yashehui.github.io/en/about/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yashehui.github.io/zh/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yashehui.github.io/en/about/" />
+  </url>
+  <url>
+    <loc>https://yashehui.github.io/zh/about/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yashehui.github.io/en/about/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yashehui.github.io/zh/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yashehui.github.io/en/about/" />
+  </url>
+  <url>
     <loc>https://yashehui.github.io/en/policies/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://yashehui.github.io/en/policies/" />
@@ -47,7 +101,7 @@
   </url>
   <url>
     <loc>https://yashehui.github.io/zh/policies/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://yashehui.github.io/en/policies/" />

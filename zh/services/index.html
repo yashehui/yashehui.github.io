@@ -1,0 +1,919 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="champagne-boutique" data-base-theme="champagne-boutique" data-mode="light"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"><title>寻表与寄卖 · 亚奢汇 · 二手名表</title><script>(function(){const allowedThemes = ["alabaster-gallery","obsidian-gold","geneva-editorial","champagne-boutique"];
+
+      (function () {
+        var root = document.documentElement;
+        var params = new URLSearchParams(window.location.search);
+        var qTheme = params.get('theme');
+        var qMode = params.get('mode');
+        var baseTheme = root.getAttribute('data-base-theme') || root.getAttribute('data-theme') || 'alabaster-gallery';
+        var activeTheme = baseTheme;
+
+        try {
+          var savedBase = sessionStorage.getItem('watch_gallery_preview_base_v1');
+          if (savedBase && savedBase !== baseTheme) {
+            sessionStorage.removeItem('watch_gallery_preview_theme_v1');
+            sessionStorage.removeItem('watch_gallery_preview_mode_v1');
+          }
+          sessionStorage.setItem('watch_gallery_preview_base_v1', baseTheme);
+
+          if (qTheme && allowedThemes.indexOf(qTheme) !== -1) {
+            activeTheme = qTheme;
+            sessionStorage.setItem('watch_gallery_preview_theme_v1', qTheme);
+          } else {
+            var sessTheme = sessionStorage.getItem('watch_gallery_preview_theme_v1');
+            if (sessTheme && allowedThemes.indexOf(sessTheme) !== -1) {
+              activeTheme = sessTheme;
+            }
+          }
+        } catch (_) {
+          if (qTheme && allowedThemes.indexOf(qTheme) !== -1) {
+            activeTheme = qTheme;
+          }
+        }
+
+        root.setAttribute('data-theme', activeTheme);
+
+        var defaultMode = activeTheme === 'obsidian-gold' ? 'dark' : 'light';
+        var mode = defaultMode;
+        if (qMode === 'light' || qMode === 'dark') {
+          mode = qMode;
+          try {
+            sessionStorage.setItem('watch_gallery_preview_mode_v1', qMode);
+          } catch (_) {}
+        } else {
+          try {
+            var sessMode = sessionStorage.getItem('watch_gallery_preview_mode_v1');
+            var savedMode = localStorage.getItem('watch_gallery_color_mode_v1');
+            if (sessMode === 'light' || sessMode === 'dark') {
+              mode = sessMode;
+            } else if (!qTheme && (savedMode === 'light' || savedMode === 'dark')) {
+              mode = savedMode;
+            }
+          } catch (_) {}
+        }
+        root.setAttribute('data-mode', mode);
+      })();
+    })();</script><meta name="description" content="私人定向寻表、二手名表直接回收与高价委托寄卖估价服务。专业制表师一对一跟进，全额保价直邮。"><link rel="canonical" href="https://yashehui.github.io/zh/services/"><link rel="alternate" hreflang="en" href="https://yashehui.github.io/en/services/"><link rel="alternate" hreflang="zh-Hans" href="https://yashehui.github.io/zh/services/"><link rel="alternate" hreflang="x-default" href="https://yashehui.github.io/en/services/"><meta property="og:type" content="website"><meta property="og:site_name" content="亚奢汇 · 二手名表"><meta property="og:title" content="寻表与寄卖 · 亚奢汇 · 二手名表"><meta property="og:description" content="私人定向寻表、二手名表直接回收与高价委托寄卖估价服务。专业制表师一对一跟进，全额保价直邮。"><meta property="og:url" content="https://yashehui.github.io/zh/services/"><meta property="og:locale" content="zh_CN"><meta property="og:image" content="https://yashehui.github.io/media/real-cartier-tank-1.webp"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="寻表与寄卖 · 亚奢汇 · 二手名表"><meta name="twitter:description" content="私人定向寻表、二手名表直接回收与高价委托寄卖估价服务。专业制表师一对一跟进，全额保价直邮。"><meta name="twitter:image" content="https://yashehui.github.io/media/real-cartier-tank-1.webp"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Inter:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Inter:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet"></noscript><link rel="stylesheet" href="/_astro/about.BksEGcQr.css"></head> <body> <div class="fx-ticker-bar"> <div class="container fx-ticker-inner"> <div class="fx-ticker-badge"> <span class="fx-dot"></span> <span id="fx-status-label" class="fx-badge-full"> 当日参考汇率 · 2026-12-08 </span> <span id="fx-status-short" class="fx-badge-short"> 实时汇率 </span> </div> <div class="fx-marquee-viewport" aria-label="全球主流货币当日实时汇率走马灯"> <div class="fx-marquee-track" id="fx-marquee-track"> <div class="fx-marquee-group"> <button type="button" class="fx-marquee-item " data-fx-pick="USD" tabindex="0" title="点击切换全站显示币种为 美元 US$"> <span class="fx-item-code">USD</span> <span class="fx-item-val" data-fx-rate-code="USD">1 USD ≈ ¥6.680</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="HKD" tabindex="0" title="点击切换全站显示币种为 港币 HK$"> <span class="fx-item-code">HKD</span> <span class="fx-item-val" data-fx-rate-code="HKD">1 HKD ≈ ¥0.853</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="EUR" tabindex="0" title="点击切换全站显示币种为 欧元 €"> <span class="fx-item-code">EUR</span> <span class="fx-item-val" data-fx-rate-code="EUR">1 EUR ≈ ¥7.247</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="GBP" tabindex="0" title="点击切换全站显示币种为 英镑 £"> <span class="fx-item-code">GBP</span> <span class="fx-item-val" data-fx-rate-code="GBP">1 GBP ≈ ¥8.672</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="CHF" tabindex="0" title="点击切换全站显示币种为 瑞郎 CHF"> <span class="fx-item-code">CHF</span> <span class="fx-item-val" data-fx-rate-code="CHF">1 CHF ≈ ¥7.829</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="JPY" tabindex="0" title="点击切换全站显示币种为 日元 JP¥"> <span class="fx-item-code">JPY</span> <span class="fx-item-val" data-fx-rate-code="JPY">100 JPY ≈ ¥4.161</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="SGD" tabindex="0" title="点击切换全站显示币种为 新币 S$"> <span class="fx-item-code">SGD</span> <span class="fx-item-val" data-fx-rate-code="SGD">1 SGD ≈ ¥5.165</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="AUD" tabindex="0" title="点击切换全站显示币种为 澳元 A$"> <span class="fx-item-code">AUD</span> <span class="fx-item-val" data-fx-rate-code="AUD">1 AUD ≈ ¥4.394</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="CAD" tabindex="0" title="点击切换全站显示币种为 加元 C$"> <span class="fx-item-code">CAD</span> <span class="fx-item-val" data-fx-rate-code="CAD">1 CAD ≈ ¥4.691</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="AED" tabindex="0" title="点击切换全站显示币种为 迪拉姆 AED"> <span class="fx-item-code">AED</span> <span class="fx-item-val" data-fx-rate-code="AED">1 AED ≈ ¥1.819</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="TWD" tabindex="0" title="点击切换全站显示币种为 台币 NT$"> <span class="fx-item-code">TWD</span> <span class="fx-item-val" data-fx-rate-code="TWD">1 TWD ≈ ¥0.202</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="KRW" tabindex="0" title="点击切换全站显示币种为 韩元 ₩"> <span class="fx-item-code">KRW</span> <span class="fx-item-val" data-fx-rate-code="KRW">1,000 KRW ≈ ¥5.063</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="MYR" tabindex="0" title="点击切换全站显示币种为 马币 RM"> <span class="fx-item-code">MYR</span> <span class="fx-item-val" data-fx-rate-code="MYR">1 MYR ≈ ¥1.598</span> </button> </div><div class="fx-marquee-group" aria-hidden="true"> <button type="button" class="fx-marquee-item " data-fx-pick="USD" tabindex="-1" title="点击切换全站显示币种为 美元 US$"> <span class="fx-item-code">USD</span> <span class="fx-item-val" data-fx-rate-code="USD">1 USD ≈ ¥6.680</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="HKD" tabindex="-1" title="点击切换全站显示币种为 港币 HK$"> <span class="fx-item-code">HKD</span> <span class="fx-item-val" data-fx-rate-code="HKD">1 HKD ≈ ¥0.853</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="EUR" tabindex="-1" title="点击切换全站显示币种为 欧元 €"> <span class="fx-item-code">EUR</span> <span class="fx-item-val" data-fx-rate-code="EUR">1 EUR ≈ ¥7.247</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="GBP" tabindex="-1" title="点击切换全站显示币种为 英镑 £"> <span class="fx-item-code">GBP</span> <span class="fx-item-val" data-fx-rate-code="GBP">1 GBP ≈ ¥8.672</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="CHF" tabindex="-1" title="点击切换全站显示币种为 瑞郎 CHF"> <span class="fx-item-code">CHF</span> <span class="fx-item-val" data-fx-rate-code="CHF">1 CHF ≈ ¥7.829</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="JPY" tabindex="-1" title="点击切换全站显示币种为 日元 JP¥"> <span class="fx-item-code">JPY</span> <span class="fx-item-val" data-fx-rate-code="JPY">100 JPY ≈ ¥4.161</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="SGD" tabindex="-1" title="点击切换全站显示币种为 新币 S$"> <span class="fx-item-code">SGD</span> <span class="fx-item-val" data-fx-rate-code="SGD">1 SGD ≈ ¥5.165</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="AUD" tabindex="-1" title="点击切换全站显示币种为 澳元 A$"> <span class="fx-item-code">AUD</span> <span class="fx-item-val" data-fx-rate-code="AUD">1 AUD ≈ ¥4.394</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="CAD" tabindex="-1" title="点击切换全站显示币种为 加元 C$"> <span class="fx-item-code">CAD</span> <span class="fx-item-val" data-fx-rate-code="CAD">1 CAD ≈ ¥4.691</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="AED" tabindex="-1" title="点击切换全站显示币种为 迪拉姆 AED"> <span class="fx-item-code">AED</span> <span class="fx-item-val" data-fx-rate-code="AED">1 AED ≈ ¥1.819</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="TWD" tabindex="-1" title="点击切换全站显示币种为 台币 NT$"> <span class="fx-item-code">TWD</span> <span class="fx-item-val" data-fx-rate-code="TWD">1 TWD ≈ ¥0.202</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="KRW" tabindex="-1" title="点击切换全站显示币种为 韩元 ₩"> <span class="fx-item-code">KRW</span> <span class="fx-item-val" data-fx-rate-code="KRW">1,000 KRW ≈ ¥5.063</span> </button><button type="button" class="fx-marquee-item " data-fx-pick="MYR" tabindex="-1" title="点击切换全站显示币种为 马币 RM"> <span class="fx-item-code">MYR</span> <span class="fx-item-val" data-fx-rate-code="MYR">1 MYR ≈ ¥1.598</span> </button> </div> </div> </div> <div class="fx-ticker-secondary">人民币基准定价 · 按当日汇率实时换算</div> </div> </div> <header class="site-header" id="site-header"> <div class="container header-inner"> <a href="/zh/" class="brand-mark"> <span class="brand-name">亚奢汇 · 二手名表</span> <span class="brand-sub">PRE-OWNED FINE TIMEPIECES</span> </a> <nav class="nav-links" aria-label="Main Navigation"> <a href="/zh/watches/" data-nav-key="collection" class>全部馆藏</a> <a href="/zh/watches/?status=SOLD" data-nav-key="sold" class>成交档案</a> <a href="/zh/services/" class="active">寻表与寄卖</a> <a href="/zh/journal/" class>钟表专栏</a> <a href="/zh/about/" class>关于与鉴定</a> <a href="/zh/policies/" class>保障政策</a> </nav> <div class="header-controls"> <select id="global-currency-select" class="currency-select" aria-label="Currency"> <option value="USD"> 美元 US$ </option><option value="CNY" selected> 人民币 ¥ </option><option value="HKD"> 港币 HK$ </option><option value="EUR"> 欧元 € </option><option value="GBP"> 英镑 £ </option><option value="CHF"> 瑞郎 CHF </option><option value="JPY"> 日元 JP¥ </option><option value="SGD"> 新币 S$ </option><option value="AUD"> 澳元 A$ </option><option value="CAD"> 加元 C$ </option><option value="AED"> 迪拉姆 AED </option><option value="TWD"> 台币 NT$ </option><option value="KRW"> 韩元 ₩ </option><option value="MYR"> 马币 RM </option> </select> <button type="button" id="color-mode-toggle" class="mode-toggle-btn" aria-label="切换浅色 / 深色模式" title="切换浅色 / 深色模式"> <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="12" cy="12" r="4.5"></circle> <line x1="12" y1="2.5" x2="12" y2="5"></line> <line x1="12" y1="19" x2="12" y2="21.5"></line> <line x1="4.93" y1="4.93" x2="6.7" y2="6.7"></line> <line x1="17.3" y1="17.3" x2="19.07" y2="19.07"></line> <line x1="2.5" y1="12" x2="5" y2="12"></line> <line x1="19" y1="12" x2="21.5" y2="12"></line> <line x1="4.93" y1="19.07" x2="6.7" y2="17.3"></line> <line x1="17.3" y1="6.7" x2="19.07" y2="4.93"></line> </svg> <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path> </svg> </button> <a href="/en/services/" id="global-lang-switch" class="lang-switch"> EN </a> <button type="button" id="mobile-menu-toggle" class="mobile-menu-btn" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mobile-nav-drawer"> <span></span> <span></span> <span></span> </button> </div> </div> </header> <!-- Mobile Navigation Drawer --> <div id="mobile-nav-backdrop" class="mobile-nav-backdrop" aria-hidden="true"></div> <aside id="mobile-nav-drawer" class="mobile-nav-drawer" aria-label="Mobile Navigation" aria-hidden="true"> <div class="mobile-nav-head"> <div> <div class="brand-name" style="font-size: 1.05rem;">亚奢汇 · 二手名表</div> <div class="brand-sub">二手高级制表</div> </div> <button type="button" id="mobile-menu-close" class="mobile-nav-close" aria-label="Close menu">&times;</button> </div> <nav class="mobile-nav-links"> <a href="/zh/" class>首页</a> <a href="/zh/watches/" data-nav-key="collection" class>全部馆藏</a> <a href="/zh/watches/?status=SOLD" data-nav-key="sold" class>成交档案</a> <a href="/zh/services/" class="active">寻表与寄卖</a> <a href="/zh/journal/" class>钟表专栏</a> <a href="/zh/about/" class>关于与鉴定</a> <a href="/zh/policies/" class>保障政策</a> </nav> <div class="mobile-nav-actions"> <button type="button" class="btn btn-primary" style="width: 100%;" data-open-inquiry data-watch-title="一般表款咨询"> 联系腕表顾问 </button> <div class="mobile-nav-sub-actions"> <button type="button" class="btn btn-outline" data-open-wechat>微信扫码咨询</button> <button type="button" class="btn btn-outline" data-copy-email>复制联系邮箱</button> </div> </div> </aside> <main>  <section class="section" style="padding-top: 52px;"> <div class="container"> <div class="section-header-centered" data-reveal style="margin-bottom: 34px;"> <div class="kicker">定制化藏家服务</div> <h1 class="editorial-heading"> <em>私人寻表</em> &amp; 回收寄卖 </h1> <p class="section-subtitle">无论是全球范围定向寻觅稀缺型号，还是为个人珍藏腕表安排直接回收或委托寄卖，均由资深顾问一对一私密跟进。</p> </div> <div class="service-tabs" role="tablist" aria-label="Services"> <button type="button" class="service-tab-btn is-active" role="tab" aria-selected="true" data-service-tab="sourcing"> 私人定向寻表 </button> <button type="button" class="service-tab-btn" role="tab" aria-selected="false" data-service-tab="consign"> 回收 / 寄卖估价 </button> </div> <!-- Tab 1: Private Sourcing --> <div id="service-panel-sourcing" class="service-panel" role="tabpanel"> <div class="service-grid"> <div class="service-info-col" data-reveal> <div class="kicker">全球寻表流程</div> <h2 class="serif-title" style="font-size: 1.85rem; margin: 8px 0 18px;"> 委托我们为您全球严选稀缺孤品 </h2> <div class="service-steps"> <div class="service-step-item"> <span class="pillar-num">01</span> <div> <strong>明确型号与品相边界</strong> <p> 告诉我们目标品牌、参考编号、年份偏好、盒证期望与预算区间。 </p> </div> </div> <div class="service-step-item"> <span class="pillar-num">02</span> <div> <strong>全球同行与私藏网络匹配</strong> <p> 依托香港、日本、欧洲及内地合作藏家渠道定向检索，仅筛选壳型饱满且未经过度抛光的表款。 </p> </div> </div> <div class="service-step-item"> <span class="pillar-num">03</span> <div> <strong>实体鉴真与保价直邮交付</strong> <p> 实物先由制表师开盖核验机芯、校表测走时并拍摄实拍视频，确认后全额保价发货。 </p> </div> </div> </div> </div> <div class="service-form-card" data-reveal style="--reveal-delay: 80ms;"> <form id="sourcing-form"> <div class="hp-field" aria-hidden="true"> <label for="src-hp">Leave blank</label> <input id="src-hp" name="hpField" type="text" tabindex="-1" autocomplete="new-password" readonly onfocus="this.removeAttribute('readonly')" value=""> </div> <div class="form-row-2"> <div class="form-field"> <label for="src-brand">目标品牌 *</label> <input id="src-brand" name="targetBrand" required placeholder="如 Cartier / Rolex / Patek Philippe"> </div> <div class="form-field"> <label for="src-model">目标型号 / Ref 编号 *</label> <input id="src-model" name="targetModel" required placeholder="如 Tank Louis WGTA0011"> </div> </div> <div class="form-row-2"> <div class="form-field"> <label for="src-era">年份偏好</label> <input id="src-era" name="preferredEra" placeholder="如 2020 年后 / 1990s 古董"> </div> <div class="form-field"> <label for="src-acc">附件期望</label> <select id="src-acc" name="accompaniments"> <option value="全套盒证优先"> 全套盒证优先 </option> <option value="含保卡即可"> 含保卡即可 </option> <option value="单表成色佳即可"> 单表成色佳即可 </option> </select> </div> </div> <div class="form-row-2"> <div class="form-field"> <label for="src-budget">目标预算范围</label> <input id="src-budget" name="budgetRange" placeholder="如 70,000 - 85,000"> </div> <div class="form-field"> <label for="src-currency">预算币种</label> <select id="src-currency" name="currency"> <option value="USD">USD</option><option value="CNY" selected>CNY</option><option value="HKD">HKD</option><option value="EUR">EUR</option><option value="GBP">GBP</option><option value="CHF">CHF</option><option value="JPY">JPY</option><option value="SGD">SGD</option><option value="AUD">AUD</option><option value="CAD">CAD</option><option value="AED">AED</option><option value="TWD">TWD</option><option value="KRW">KRW</option><option value="MYR">MYR</option> </select> </div> </div> <div class="form-row-2"> <div class="form-field"> <label for="src-name">您的称呼 *</label> <input id="src-name" name="customerName" required> </div> <div class="form-field"> <label for="src-email">电子邮箱 *</label> <input id="src-email" name="customerEmail" type="email" required> </div> </div> <div class="form-row-2"> <div class="form-field"> <label for="src-wa">WhatsApp / 微信 / 联系电话（选填）</label> <input id="src-wa" name="customerWhatsapp" placeholder="+86 / 微信号 / WhatsApp"> </div> <div class="form-field"> <label for="src-city">收货城市 / 国家</label> <input id="src-city" name="deliveryCity" placeholder="如 香港 / 上海 / 新加坡 / 伦敦"> </div> </div> <div class="form-field"> <label for="src-msg">补充要求（表盘颜色、成色要求或时间期限）</label> <textarea id="src-msg" name="message" rows="3"></textarea> </div> <div id="sourcing-feedback" class="service-feedback" hidden></div> <div class="service-form-actions"> <button type="submit" id="sourcing-submit-btn" class="btn btn-primary"> 提交寻表委托 </button> <button type="button" id="sourcing-wa-btn" class="btn btn-whatsapp"> 一键通过 WhatsApp 发送寻表需求 </button> </div> </form> </div> </div> </div> <!-- Tab 2: Sell / Consign --> <div id="service-panel-consign" class="service-panel" role="tabpanel" hidden> <div class="service-grid"> <div class="service-info-col"> <div class="kicker">藏品变现方案</div> <h2 class="serif-title" style="font-size: 1.85rem; margin: 8px 0 18px;"> 直接买断回收或高价委托寄卖 </h2> <div class="service-compare-stack"> <div class="pillar-card" style="padding: 22px 24px;"> <div class="pillar-num">OPTION A</div> <h3 class="serif-title" style="font-size: 1.35rem; margin-bottom: 8px;"> 直接买断回收（极速打款） </h3> <p style="margin: 0; color: var(--ink-muted); font-size: 0.9rem;"> 先发图初步报价，验表无误后当日银行电汇或转账结清全款，无需等待市场成交周期。 </p> </div> <div class="pillar-card" style="padding: 22px 24px;"> <div class="pillar-num">OPTION B</div> <h3 class="serif-title" style="font-size: 1.35rem; margin-bottom: 8px;"> 全球独立站委托寄卖（更高到手净价） </h3> <p style="margin: 0; color: var(--ink-muted); font-size: 0.9rem;"> 由我们提供专业棚拍、中英双语编目、鉴真背书及面向海内外藏家的全渠道展示，成交后透明结算。 </p> </div> </div> </div> <div class="service-form-card"> <form id="consign-form"> <div class="hp-field" aria-hidden="true"> <label for="con-hp">Leave blank</label> <input id="con-hp" name="hpField" type="text" tabindex="-1" autocomplete="new-password" readonly onfocus="this.removeAttribute('readonly')" value=""> </div> <div class="form-row-2"> <div class="form-field"> <label for="con-mode">期望合作方式</label> <select id="con-mode" name="serviceMode"> <option value="两者皆可，对比报价"> 两者皆可，对比报价 </option> <option value="直接买断回收"> 直接买断回收 </option> <option value="委托寄卖"> 委托寄卖 </option> </select> </div> <div class="form-field"> <label for="con-brand">腕表品牌 *</label> <input id="con-brand" name="brand" required placeholder="Cartier / Rolex / Patek Philippe ..."> </div> </div> <div class="form-row-2"> <div class="form-field"> <label for="con-model">型号与参考编号 (Ref) *</label> <input id="con-model" name="modelRef" required placeholder="e.g. Santos WSSA0029"> </div> <div class="form-field"> <label for="con-year">购买年份 / 保卡年份</label> <input id="con-year" name="year" placeholder="e.g. 2022 / circa 1998"> </div> </div> <div class="form-row-2"> <div class="form-field"> <label for="con-cond">自评成色</label> <select id="con-cond" name="condition"> <option value="未佩戴 / 全新">未佩戴 / 全新</option> <option value="准新（98–99新）">准新（98–99新）</option> <option value="极佳（95–97新）">极佳（95–97新）</option> <option value="日常佩戴 / 古董">日常佩戴 / 古董</option> </select> </div> <div class="form-field"> <label for="con-acc">盒证附件</label> <select id="con-acc" name="accessories"> <option value="原盒 + 原卡齐全">原盒 + 原卡齐全</option> <option value="仅保卡 / 出生纸">仅保卡 / 出生纸</option> <option value="仅原装表盒">仅原装表盒</option> <option value="单表无附件">单表无附件</option> </select> </div> </div> <div class="form-row-2"> <div class="form-field"> <label for="con-price">期望到手价（含币种）</label> <input id="con-price" name="expectedPrice" placeholder="如 ¥68,000 或 US$9,500"> </div> <div class="form-field"> <label for="con-name">您的称呼 *</label> <input id="con-name" name="customerName" required> </div> </div> <div class="form-row-2"> <div class="form-field"> <label for="con-email">电子邮箱 *</label> <input id="con-email" name="customerEmail" type="email" required> </div> <div class="form-field"> <label for="con-wa">WhatsApp / 微信 / 联系电话（选填）</label> <input id="con-wa" name="customerWhatsapp" placeholder="+86 / 微信号 / WhatsApp"> </div> </div> <div class="form-field"> <label for="con-msg">表况说明（是否有抛光、维修史或表带更换）*</label> <textarea id="con-msg" name="message" rows="3" required placeholder="简述腕表所在城市及实况；提交后可通过微信/WhatsApp发送实拍图以获取精准报价。"></textarea> </div> <div id="consign-feedback" class="service-feedback" hidden></div> <div class="service-form-actions"> <button type="submit" id="consign-submit-btn" class="btn btn-primary"> 提交估价申请 </button> <button type="button" id="consign-wa-btn" class="btn btn-whatsapp"> 带参数跳转 WhatsApp 发图估价 </button> </div> </form> </div> </div> </div> </div> </section> <script>(function(){const serviceBootstrap = {"locale":"zh","waPhone":"8613202050066","storeName":"亚奢汇 · 二手名表","endpoint":"https://watch-inquiry-relay.fanjinchen.workers.dev/","labels":{"submitting":"正在提交...","submitSourcing":"提交寻表委托","submitConsign":"提交估价申请","success":"感谢咨询！我们已收到您的表款询价，顾问将尽快与您联系。","error":"提交失败，请直接通过 WhatsApp 或邮箱联系我们。","rateLimited":"您刚刚已提交过一次咨询，请稍候 1 分钟再发送。"}};
+
+    (function () {
+      const pageEnteredPerf = typeof performance !== 'undefined' && performance.now ? performance.now() : 0;
+      const tabBtns = Array.from(document.querySelectorAll('[data-service-tab]'));
+      const sourcingPanel = document.getElementById('service-panel-sourcing');
+      const consignPanel = document.getElementById('service-panel-consign');
+
+      function switchTab(tabKey, syncUrl) {
+        const active = tabKey === 'consign' ? 'consign' : 'sourcing';
+        tabBtns.forEach((btn) => {
+          const isMatch = btn.getAttribute('data-service-tab') === active;
+          btn.classList.toggle('is-active', isMatch);
+          btn.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+        });
+        if (sourcingPanel) sourcingPanel.hidden = active !== 'sourcing';
+        if (consignPanel) consignPanel.hidden = active !== 'consign';
+        if (syncUrl && window.history && window.history.replaceState) {
+          const params = new URLSearchParams(window.location.search);
+          params.set('tab', active);
+          const nextUrl = window.location.pathname + '?' + params.toString() + (window.location.hash || '');
+          window.history.replaceState(null, '', nextUrl);
+        }
+      }
+
+      const urlParams = new URLSearchParams(window.location.search);
+      const initialTab = urlParams.get('tab') === 'consign' ? 'consign' : 'sourcing';
+      switchTab(initialTab, false);
+
+      // Prefill sourcing form when arriving from a SOLD watch detail page
+      const qBrand = urlParams.get('brand') || '';
+      const qModel = urlParams.get('model') || '';
+      const qRef = urlParams.get('ref') || '';
+      if (qBrand) {
+        const el = document.getElementById('src-brand');
+        if (el) el.value = qBrand;
+      }
+      if (qModel || qRef) {
+        const el = document.getElementById('src-model');
+        if (el) el.value = qRef ? (qModel ? qModel + ' Ref. ' + qRef : qRef) : qModel;
+      }
+      if (qBrand || qModel || qRef) {
+        const msgEl = document.getElementById('src-msg');
+        if (msgEl && !msgEl.value) {
+          msgEl.value =
+            serviceBootstrap.locale === 'zh'
+              ? '希望委托顾问寻购同款 ' + [qBrand, qModel, qRef ? 'Ref. ' + qRef : ''].filter(Boolean).join(' ') + '。'
+              : 'Looking to source a comparable ' + [qBrand, qModel, qRef ? 'Ref. ' + qRef : ''].filter(Boolean).join(' ') + '.';
+        }
+      }
+
+      tabBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const key = btn.getAttribute('data-service-tab');
+          switchTab(key, true);
+        });
+      });
+
+      function showFeedback(el, ok, text) {
+        if (!el) return;
+        el.hidden = false;
+        el.style.color = ok ? 'var(--status-available)' : '#B84444';
+        el.textContent = text;
+      }
+
+      async function submitLeadForm(opts) {
+        const { formEl, submitBtn, feedbackEl, defaultSubmitLabel, inquiryType, buildWatchTitle, buildMessage, buildMeta } = opts;
+        const lastSubmitKey = 'watch_gallery_last_inquiry_ts_v1';
+        try {
+          const lastTs = Number(sessionStorage.getItem(lastSubmitKey) || 0);
+          if (lastTs && Date.now() - lastTs < 60000) {
+            showFeedback(feedbackEl, false, serviceBootstrap.labels.rateLimited);
+            return;
+          }
+        } catch (_) {}
+
+        const fd = new FormData(formEl);
+        const customerEmail = String(fd.get('customerEmail') || '');
+        const watchTitle = buildWatchTitle(fd);
+        const message = buildMessage(fd);
+        const meta = buildMeta(fd);
+        const isFormspree = /formspree\.io/i.test(serviceBootstrap.endpoint || '');
+        const elapsedMs =
+          pageEnteredPerf && typeof performance !== 'undefined' && performance.now
+            ? Math.max(0, Math.round(performance.now() - pageEnteredPerf))
+            : 5000;
+
+        const payload = {
+          inquiryType,
+          watchTitle,
+          customerName: String(fd.get('customerName') || ''),
+          customerEmail,
+          customerWhatsapp: String(fd.get('customerWhatsapp') || ''),
+          message,
+          meta,
+          language: serviceBootstrap.locale,
+          sourceUrl: window.location.href,
+          currency: String(fd.get('currency') || ''),
+          priceDisplay: String(fd.get('budgetRange') || fd.get('expectedPrice') || ''),
+          hpField: String(fd.get('hpField') || ''),
+          formElapsedMs: elapsedMs,
+          ...(isFormspree
+            ? {
+                email: customerEmail,
+                _subject: '[' + serviceBootstrap.storeName + '] ' + inquiryType + ': ' + watchTitle,
+              }
+            : {}),
+        };
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = serviceBootstrap.labels.submitting;
+        if (feedbackEl) feedbackEl.hidden = true;
+
+        try {
+          if (!serviceBootstrap.endpoint) throw new Error('No endpoint configured');
+          const res = await fetch(serviceBootstrap.endpoint, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify(payload),
+          });
+          const json = await res.json().catch(() => ({}));
+          if (!res.ok || json.ok === false) throw new Error('HTTP ' + res.status);
+          try {
+            sessionStorage.setItem(lastSubmitKey, String(Date.now()));
+          } catch (_) {}
+          showFeedback(feedbackEl, true, serviceBootstrap.labels.success);
+          formEl.reset();
+        } catch (_) {
+          showFeedback(feedbackEl, false, serviceBootstrap.labels.error);
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = defaultSubmitLabel;
+        }
+      }
+
+      const sourcingForm = document.getElementById('sourcing-form');
+      if (sourcingForm) {
+        sourcingForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          submitLeadForm({
+            formEl: sourcingForm,
+            submitBtn: document.getElementById('sourcing-submit-btn'),
+            feedbackEl: document.getElementById('sourcing-feedback'),
+            defaultSubmitLabel: serviceBootstrap.labels.submitSourcing,
+            inquiryType: 'SOURCING',
+            buildWatchTitle: (fd) => [fd.get('targetBrand'), fd.get('targetModel')].filter(Boolean).join(' '),
+            buildMessage: (fd) => {
+              const note = String(fd.get('message') || '').trim();
+              if (note) return note;
+              return serviceBootstrap.locale === 'zh'
+                ? '私人定向寻表委托：' + [fd.get('targetBrand'), fd.get('targetModel')].filter(Boolean).join(' ')
+                : 'Private sourcing request for ' + [fd.get('targetBrand'), fd.get('targetModel')].filter(Boolean).join(' ');
+            },
+            buildMeta: (fd) => ({
+              targetBrand: String(fd.get('targetBrand') || ''),
+              targetModel: String(fd.get('targetModel') || ''),
+              preferredEra: String(fd.get('preferredEra') || ''),
+              accompaniments: String(fd.get('accompaniments') || ''),
+              budgetRange: String(fd.get('budgetRange') || '') + (fd.get('currency') ? ' ' + fd.get('currency') : ''),
+              deliveryCity: String(fd.get('deliveryCity') || ''),
+            }),
+          });
+        });
+      }
+
+      const sourcingWaBtn = document.getElementById('sourcing-wa-btn');
+      if (sourcingWaBtn && sourcingForm) {
+        sourcingWaBtn.addEventListener('click', () => {
+          const fd = new FormData(sourcingForm);
+          const brand = String(fd.get('targetBrand') || '-');
+          const model = String(fd.get('targetModel') || '-');
+          const era = String(fd.get('preferredEra') || '-');
+          const acc = String(fd.get('accompaniments') || '-');
+          const budget = [fd.get('budgetRange'), fd.get('currency')].filter(Boolean).join(' ') || '-';
+          const note = String(fd.get('message') || '').trim();
+          const msg =
+            serviceBootstrap.locale === 'zh'
+              ? '您好，我想委托私人寻表：\n品牌：' + brand + '\n型号/Ref：' + model + '\n年份偏好：' + era + '\n附件要求：' + acc + '\n目标预算：' + budget + (note ? '\n补充说明：' + note : '')
+              : 'Hello, I would like to commission private sourcing:\nBrand: ' + brand + '\nModel/Ref: ' + model + '\nPreferred Era: ' + era + '\nAccompaniments: ' + acc + '\nTarget Budget: ' + budget + (note ? '\nNotes: ' + note : '');
+          window.open('https://wa.me/' + serviceBootstrap.waPhone + '?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
+        });
+      }
+
+      const consignForm = document.getElementById('consign-form');
+      if (consignForm) {
+        consignForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          submitLeadForm({
+            formEl: consignForm,
+            submitBtn: document.getElementById('consign-submit-btn'),
+            feedbackEl: document.getElementById('consign-feedback'),
+            defaultSubmitLabel: serviceBootstrap.labels.submitConsign,
+            inquiryType: 'CONSIGN',
+            buildWatchTitle: (fd) => [fd.get('brand'), fd.get('modelRef')].filter(Boolean).join(' '),
+            buildMessage: (fd) => String(fd.get('message') || '').trim(),
+            buildMeta: (fd) => ({
+              serviceMode: String(fd.get('serviceMode') || ''),
+              brand: String(fd.get('brand') || ''),
+              modelRef: String(fd.get('modelRef') || ''),
+              year: String(fd.get('year') || ''),
+              condition: String(fd.get('condition') || ''),
+              accessories: String(fd.get('accessories') || ''),
+              expectedPrice: String(fd.get('expectedPrice') || ''),
+            }),
+          });
+        });
+      }
+
+      const consignWaBtn = document.getElementById('consign-wa-btn');
+      if (consignWaBtn && consignForm) {
+        consignWaBtn.addEventListener('click', () => {
+          const fd = new FormData(consignForm);
+          const mode = String(fd.get('serviceMode') || '-');
+          const brand = String(fd.get('brand') || '-');
+          const model = String(fd.get('modelRef') || '-');
+          const year = String(fd.get('year') || '-');
+          const cond = String(fd.get('condition') || '-');
+          const acc = String(fd.get('accessories') || '-');
+          const price = String(fd.get('expectedPrice') || '-');
+          const msg =
+            serviceBootstrap.locale === 'zh'
+              ? '您好，我想咨询腕表回收/寄卖估价（稍后发送实物图）：\n方式：' + mode + '\n品牌：' + brand + '\n型号/Ref：' + model + '\n年份：' + year + '\n成色：' + cond + '\n附件：' + acc + '\n心理期望价：' + price
+              : 'Hello, I would like a buyout/consignment valuation (will attach photos):\nService: ' + mode + '\nBrand: ' + brand + '\nModel/Ref: ' + model + '\nYear: ' + year + '\nCondition: ' + cond + '\nAccompaniments: ' + acc + '\nExpected Price: ' + price;
+          window.open('https://wa.me/' + serviceBootstrap.waPhone + '?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
+        });
+      }
+    })();
+  })();</script>  </main> <footer class="site-footer"> <div class="container"> <div class="footer-grid"> <div> <div class="brand-name" style="margin-bottom: 10px;">亚奢汇 · 二手名表</div> <p style="color: var(--ink-muted); font-size: 0.9rem; margin: 0 0 20px; max-width: 390px;"> 甄选全球二手高级制表 · 每一枚皆经鉴定之孤品馆藏 </p> <div style="display: flex; flex-wrap: wrap; gap: 10px;"> <button type="button" class="btn btn-outline btn-compact" data-open-wechat> 微信扫码咨询 </button> <button type="button" class="btn btn-outline btn-compact" data-copy-email> 复制联系邮箱 </button> </div> </div> <div> <div class="kicker" style="margin-bottom: 14px;">站点导航</div> <div class="footer-links"> <a href="/zh/">首页</a> <a href="/zh/watches/" data-nav-key="collection">全部馆藏</a> <a href="/zh/watches/?status=SOLD" data-nav-key="sold">成交档案</a> <a href="/zh/services/">寻表与寄卖</a> <a href="/zh/journal/">钟表专栏</a> <a href="/zh/about/">关于与鉴定</a> <a href="/zh/policies/">保障政策</a> </div> </div> <div> <div class="kicker" style="margin-bottom: 14px;">私人顾问</div> <div class="footer-contact"> <div>WhatsApp: ++8613202050066</div> <div>WeChat: YqYn262626</div> <div>Email: gracepeiyan@gmail.com</div> </div> </div> </div> <div class="footer-disclaimer"> <p style="margin: 0 0 8px;">本独立站为独立的二手奢侈品腕表经销商，与 Cartier、Rolex、Patek Philippe、Audemars Piguet、Vacheron Constantin、Jaeger-LeCoultre、Omega、A. Lange &amp; Söhne、Breguet、Piaget 及本站展示的任何制表品牌均无官方授权、代理或隶属关系。所有品牌名称与商标归各自权利人所有。</p> <p style="margin: 0;">© 2026 亚奢汇 · 二手名表. All rights reserved.</p> </div> </div> </footer> <!-- Subtle Floating Concierge & Back-to-Top Controls --> <div class="floating-dock" aria-label="Quick actions"> <button type="button" class="dock-btn dock-concierge" data-open-inquiry data-watch-title="一般表款咨询" aria-label="私人顾问" title="私人顾问"> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path> </svg> <span>私人顾问</span> </button> <button type="button" id="back-to-top-btn" class="dock-btn dock-top" aria-label="返回顶部" title="返回顶部"> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <polyline points="18 15 12 9 6 15"></polyline> </svg> </button> </div> <!-- WeChat QR Modal --> <div id="wechat-modal" class="modal-backdrop" role="dialog" aria-modal="true"> <div class="modal-panel" style="text-align: center; max-width: 400px;"> <button type="button" class="modal-close" data-close-modal>&times;</button> <div class="kicker">微信专属腕表顾问</div> <h3 class="serif-title" style="font-size: 1.65rem; margin: 8px 0 18px;">亚奢汇 · 二手名表</h3> <img src="/media/site/1796200795833-39109d0e90d2.webp" alt="WeChat QR" style="width: 240px; height: auto; margin: 0 auto 16px; border: 1px solid var(--border); background: #FFFFFF; padding: 8px;"> <p style="font-size: 0.9rem; color: var(--ink-muted); margin: 0 0 16px;"> 微信号: <strong>YqYn262626</strong> </p> <div style="display: flex; flex-direction: column; gap: 8px;"> <button type="button" class="btn btn-primary" style="width: 100%;" data-copy-wechat> 复制微信号 </button> <button type="button" id="copy-wechat-script-btn" class="btn btn-outline" style="width: 100%;" hidden> 复制本表咨询话术 </button> </div> </div> </div> <!-- Private Inquiry Modal --> <div id="inquiry-modal" class="modal-backdrop" role="dialog" aria-modal="true"> <div class="modal-panel"> <button type="button" class="modal-close" data-close-modal>&times;</button> <div class="kicker">表款私享询价</div> <h3 id="inquiry-watch-heading" class="serif-title" style="font-size: 1.6rem; margin: 8px 0 18px;"> 亚奢汇 · 二手名表 </h3> <form id="global-inquiry-form"> <input type="hidden" name="watchId" id="inq-watch-id" value=""> <input type="hidden" name="watchSku" id="inq-watch-sku" value=""> <input type="hidden" name="watchTitle" id="inq-watch-title" value=""> <div class="hp-field" aria-hidden="true"> <label for="inq-hp-ext">Leave blank</label> <input id="inq-hp-ext" name="hpField" type="text" tabindex="-1" autocomplete="new-password" readonly onfocus="this.removeAttribute('readonly')" value=""> </div> <div class="form-field"> <label for="inq-name">您的称呼 *</label> <input id="inq-name" name="customerName" required> </div> <div class="form-field"> <label for="inq-email">电子邮箱 *</label> <input id="inq-email" name="customerEmail" type="email" required> </div> <div class="form-field"> <label for="inq-whatsapp">WhatsApp / 微信 / 联系电话（选填）</label> <input id="inq-whatsapp" name="customerWhatsapp" placeholder="+86 / 微信号 / WhatsApp ..."> </div> <div class="form-field"> <label for="inq-message">咨询内容 *</label> <textarea id="inq-message" name="message" rows="4" required></textarea> </div> <div id="inq-feedback" style="font-size: 0.86rem; margin-bottom: 12px; display: none;"></div> <button type="submit" id="inq-submit-btn" class="btn btn-primary" style="width: 100%;"> 提交询价 </button> </form> </div> </div> <script>(function(){const fxBootstrap = {"locale":"zh","defaultCurrency":"CNY","fxMode":"AUTO_DAILY","fxRounding":"TEN","fxCustomEndpoint":"","snapshotDate":"2026-12-08","snapshotSource":"ExchangeRate-API (open.er-api.com)","snapshotRates":{"CNY":1,"USD":0.149708,"HKD":1.172777,"EUR":0.137992,"GBP":0.115309,"CHF":0.127729,"JPY":24.034746,"SGD":0.193603,"AUD":0.227586,"CAD":0.213166,"AED":0.5498,"TWD":4.957858,"KRW":197.511357,"MYR":0.625743},"currencyCodes":["USD","CNY","HKD","EUR","GBP","CHF","JPY","SGD","AUD","CAD","AED","TWD","KRW","MYR"],"currencyMeta":{"USD":{"symbol":"US$","code":"USD","labelEn":"USD ($)","labelZh":"美元 US$","nameZh":"美元","quoteUnit":1,"roundScale":1},"CNY":{"symbol":"¥","code":"CNY","labelEn":"CNY (¥)","labelZh":"人民币 ¥","nameZh":"人民币","quoteUnit":1,"roundScale":1},"HKD":{"symbol":"HK$","code":"HKD","labelEn":"HKD (HK$)","labelZh":"港币 HK$","nameZh":"港币","quoteUnit":1,"roundScale":1},"EUR":{"symbol":"€","code":"EUR","labelEn":"EUR (€)","labelZh":"欧元 €","nameZh":"欧元","quoteUnit":1,"roundScale":1},"GBP":{"symbol":"£","code":"GBP","labelEn":"GBP (£)","labelZh":"英镑 £","nameZh":"英镑","quoteUnit":1,"roundScale":1},"CHF":{"symbol":"CHF ","code":"CHF","labelEn":"CHF (Fr.)","labelZh":"瑞郎 CHF","nameZh":"瑞士法郎","quoteUnit":1,"roundScale":1},"JPY":{"symbol":"JP¥","code":"JPY","labelEn":"JPY (¥)","labelZh":"日元 JP¥","nameZh":"日元","quoteUnit":100,"roundScale":10},"SGD":{"symbol":"S$","code":"SGD","labelEn":"SGD (S$)","labelZh":"新币 S$","nameZh":"新加坡元","quoteUnit":1,"roundScale":1},"AUD":{"symbol":"A$","code":"AUD","labelEn":"AUD (A$)","labelZh":"澳元 A$","nameZh":"澳元","quoteUnit":1,"roundScale":1},"CAD":{"symbol":"C$","code":"CAD","labelEn":"CAD (C$)","labelZh":"加元 C$","nameZh":"加元","quoteUnit":1,"roundScale":1},"AED":{"symbol":"AED ","code":"AED","labelEn":"AED (د.إ)","labelZh":"迪拉姆 AED","nameZh":"阿联酋迪拉姆","quoteUnit":1,"roundScale":1},"TWD":{"symbol":"NT$","code":"TWD","labelEn":"TWD (NT$)","labelZh":"台币 NT$","nameZh":"新台币","quoteUnit":1,"roundScale":10},"KRW":{"symbol":"₩","code":"KRW","labelEn":"KRW (₩)","labelZh":"韩元 ₩","nameZh":"韩元","quoteUnit":1000,"roundScale":100},"MYR":{"symbol":"RM ","code":"MYR","labelEn":"MYR (RM)","labelZh":"马币 RM","nameZh":"马来西亚林吉特","quoteUnit":1,"roundScale":1}},"priceOnRequestLabel":"价格面议","fxNotePrefix":"当日参考汇率","inquiryEndpointUrl":"https://watch-inquiry-relay.fanjinchen.workers.dev/","analyticsEndpointUrl":"https://watch-inquiry-relay.fanjinchen.workers.dev/e","pageType":"SERVICES","trackWatch":null,"contactEmail":"gracepeiyan@gmail.com","wechatId":"YqYn262626","storeName":"亚奢汇 · 二手名表","labels":{"emailCopied":"邮箱已复制","wechatCopied":"微信号已复制","wechatScriptCopied":"咨询话术已复制","modalSubmitting":"正在提交...","modalSubmit":"提交询价","modalSuccess":"感谢咨询！我们已收到您的表款询价，顾问将尽快与您联系。","modalError":"提交失败，请直接通过 WhatsApp 或邮箱联系我们。","modalRateLimited":"您刚刚已提交过一次咨询，请稍候 1 分钟再发送。","priceOnRequest":"价格面议"}};
+
+      (function () {
+        const CURRENCY_META_MAP = fxBootstrap.currencyMeta || {};
+        const CURRENCY_CODES_LIST = fxBootstrap.currencyCodes || Object.keys(CURRENCY_META_MAP);
+        const CURRENCY_SYMBOLS = {};
+        CURRENCY_CODES_LIST.forEach((code) => {
+          if (CURRENCY_META_MAP[code]) CURRENCY_SYMBOLS[code] = CURRENCY_META_MAP[code].symbol;
+        });
+        const STORAGE_CUR_KEY = 'watch_gallery_currency_v1';
+        const STORAGE_FX_KEY = 'watch_gallery_daily_fx_cny_v3';
+        const STORAGE_MODE_KEY = 'watch_gallery_color_mode_v1';
+
+        // Light / Dark Mode Switcher
+        const modeBtn = document.getElementById('color-mode-toggle');
+        if (modeBtn) {
+          modeBtn.addEventListener('click', () => {
+            const root = document.documentElement;
+            const current = root.getAttribute('data-mode') === 'dark' ? 'dark' : 'light';
+            const next = current === 'dark' ? 'light' : 'dark';
+            root.classList.add('theme-transitioning');
+            root.setAttribute('data-mode', next);
+            try {
+              localStorage.setItem(STORAGE_MODE_KEY, next);
+              sessionStorage.setItem('watch_gallery_preview_mode_v1', next);
+            } catch (_) {}
+            window.setTimeout(() => root.classList.remove('theme-transitioning'), 420);
+          });
+        }
+
+        // Scroll State Header (with hysteresis, zero layout shift) & Back-to-Top
+        const siteHeader = document.getElementById('site-header');
+        const backToTopBtn = document.getElementById('back-to-top-btn');
+        let isHeaderScrolled = false;
+        let scrollRaf = 0;
+        function syncScrollUi() {
+          scrollRaf = 0;
+          const y = window.scrollY || document.documentElement.scrollTop || 0;
+          if (!isHeaderScrolled && y > 48) {
+            isHeaderScrolled = true;
+            if (siteHeader) siteHeader.classList.add('is-scrolled');
+          } else if (isHeaderScrolled && y < 16) {
+            isHeaderScrolled = false;
+            if (siteHeader) siteHeader.classList.remove('is-scrolled');
+          }
+          if (backToTopBtn) backToTopBtn.classList.toggle('visible', y > 420);
+        }
+        window.addEventListener(
+          'scroll',
+          () => {
+            if (!scrollRaf) scrollRaf = window.requestAnimationFrame(syncScrollUi);
+          },
+          { passive: true },
+        );
+        syncScrollUi();
+
+        if (backToTopBtn) {
+          backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        }
+
+        // Global Scroll-Reveal Choreography
+        const revealNodes = Array.from(document.querySelectorAll('[data-reveal]'));
+        if (revealNodes.length) {
+          const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          if (reduceMotion || !('IntersectionObserver' in window)) {
+            revealNodes.forEach((el) => el.classList.add('is-visible'));
+          } else {
+            const observer = new IntersectionObserver(
+              (entries) => {
+                entries.forEach((entry) => {
+                  if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target);
+                  }
+                });
+              },
+              { rootMargin: '0px 0px -6% 0px', threshold: 0.06 },
+            );
+            revealNodes.forEach((el) => observer.observe(el));
+          }
+        }
+
+        // FX Rate & Currency Engine
+        const todayKey = new Date().toISOString().slice(0, 10);
+        let activeRates = Object.assign({ CNY: 1 }, fxBootstrap.snapshotRates || {});
+        let activeFxDate = fxBootstrap.snapshotDate || todayKey;
+        let activeFxLive = false;
+
+        function mergeLiveRates(incoming) {
+          const next = Object.assign({ CNY: 1 }, fxBootstrap.snapshotRates || {});
+          if (incoming) {
+            CURRENCY_CODES_LIST.forEach((code) => {
+              if (code === 'CNY') {
+                next.CNY = 1;
+                return;
+              }
+              const val = Number(incoming[code]);
+              if (Number.isFinite(val) && val > 0) {
+                next[code] = val;
+              }
+            });
+            if (!incoming.AED && Number.isFinite(Number(incoming.USD)) && Number(incoming.USD) > 0) {
+              next.AED = Number((Number(incoming.USD) * 3.6725).toFixed(6));
+            }
+          }
+          return next;
+        }
+
+        function getSelectedCurrency() {
+          const saved = localStorage.getItem(STORAGE_CUR_KEY);
+          if (saved && CURRENCY_SYMBOLS[saved]) return saved;
+          return fxBootstrap.defaultCurrency || 'USD';
+        }
+
+        function convertFromCny(priceCny, currency) {
+          if (currency === 'CNY') return Math.round(priceCny);
+          const rate = Number(activeRates[currency] || 0);
+          if (!rate) return Math.round(priceCny);
+          const meta = CURRENCY_META_MAP[currency] || { roundScale: 1 };
+          const scale = Number(meta.roundScale || 1);
+          const raw = priceCny * rate;
+          if (fxBootstrap.fxRounding === 'HUNDRED' && raw >= 500 * scale) {
+            const step = 100 * scale;
+            return Math.round(raw / step) * step;
+          }
+          if (fxBootstrap.fxRounding === 'TEN' && raw >= 100 * scale) {
+            const step = 10 * scale;
+            return Math.round(raw / step) * step;
+          }
+          return Math.round(raw);
+        }
+
+        function formatPrice(amount, currency) {
+          return (CURRENCY_SYMBOLS[currency] || '') + Math.round(amount).toLocaleString('en-US');
+        }
+
+        function formatMarqueeValue(code) {
+          const meta = CURRENCY_META_MAP[code] || { quoteUnit: 1 };
+          const unit = Number(meta.quoteUnit || 1);
+          const rate = Number(activeRates[code] || 0);
+          if (!rate) return unit.toLocaleString('en-US') + ' ' + code + ' ≈ - CNY';
+          const cnyVal = unit / rate;
+          const digits = cnyVal >= 10 ? 2 : 3;
+          return unit.toLocaleString('en-US') + ' ' + code + ' ≈ ¥' + cnyVal.toFixed(digits);
+        }
+
+        function renderAllPrices() {
+          const cur = getSelectedCurrency();
+          const select = document.getElementById('global-currency-select');
+          if (select) select.value = cur;
+
+          const nodes = document.querySelectorAll('[data-price-cny]');
+          nodes.forEach((el) => {
+            const isPor = el.getAttribute('data-price-por') === 'true';
+            if (isPor) {
+              el.textContent = fxBootstrap.priceOnRequestLabel;
+              return;
+            }
+            const cny = Number(el.getAttribute('data-price-cny') || 0);
+            const converted = convertFromCny(cny, cur);
+            el.textContent = formatPrice(converted, cur);
+          });
+
+          const statusEl = document.getElementById('fx-status-label');
+          const statusShortEl = document.getElementById('fx-status-short');
+          const liveBadge = activeFxLive
+            ? (fxBootstrap.locale === 'zh' ? '实时' : 'Live')
+            : (fxBootstrap.locale === 'zh' ? '快照' : 'Snapshot');
+          if (statusEl) {
+            statusEl.textContent = fxBootstrap.fxNotePrefix + ' (' + liveBadge + ' · ' + activeFxDate + ')';
+          }
+          if (statusShortEl) {
+            statusShortEl.textContent = fxBootstrap.locale === 'zh' ? liveBadge + '汇率' : liveBadge + ' FX';
+          }
+
+          document.querySelectorAll('[data-fx-rate-code]').forEach((el) => {
+            const code = el.getAttribute('data-fx-rate-code');
+            if (code) el.textContent = formatMarqueeValue(code);
+          });
+
+          document.querySelectorAll('[data-fx-pick]').forEach((btn) => {
+            btn.classList.toggle('is-active', btn.getAttribute('data-fx-pick') === cur);
+          });
+
+          window.__watchGalleryFx = {
+            currency: cur,
+            rates: activeRates,
+            symbols: CURRENCY_SYMBOLS,
+            meta: CURRENCY_META_MAP,
+            convertFromCny,
+          };
+          window.dispatchEvent(new CustomEvent('watch-fx-updated', { detail: window.__watchGalleryFx }));
+        }
+
+        async function fetchWithTimeout(url, ms) {
+          const ctrl = new AbortController();
+          const timer = setTimeout(() => ctrl.abort(), ms);
+          try {
+            const res = await fetch(url, { signal: ctrl.signal });
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            return await res.json();
+          } finally {
+            clearTimeout(timer);
+          }
+        }
+
+        async function syncDailyLiveRates() {
+          if (fxBootstrap.fxMode !== 'AUTO_DAILY') return;
+
+          try {
+            const cachedRaw = localStorage.getItem(STORAGE_FX_KEY);
+            if (cachedRaw) {
+              const cached = JSON.parse(cachedRaw);
+              if (cached && cached.date === todayKey && cached.rates && cached.rates.USD && cached.rates.JPY) {
+                activeRates = mergeLiveRates(cached.rates);
+                activeFxDate = cached.date;
+                activeFxLive = true;
+                renderAllPrices();
+                return;
+              }
+            }
+          } catch (_) {}
+
+          const sources = [];
+          if (fxBootstrap.fxCustomEndpoint) {
+            sources.push({ type: 'custom', url: fxBootstrap.fxCustomEndpoint });
+          }
+          sources.push({ type: 'erapi', url: 'https://open.er-api.com/v6/latest/CNY' });
+          sources.push({
+            type: 'frankfurter',
+            url: 'https://api.frankfurter.dev/v1/latest?base=CNY&symbols=USD,HKD,EUR,GBP,CHF,JPY,SGD,AUD,CAD,KRW,MYR',
+          });
+
+          for (const src of sources) {
+            try {
+              const data = await fetchWithTimeout(src.url, 5500);
+              const ratesObj = data && data.rates;
+              if (ratesObj && ratesObj.USD && ratesObj.HKD && ratesObj.EUR) {
+                activeRates = mergeLiveRates(ratesObj);
+                activeFxDate = todayKey;
+                activeFxLive = true;
+                try {
+                  localStorage.setItem(STORAGE_FX_KEY, JSON.stringify({ date: todayKey, rates: activeRates }));
+                } catch (_) {}
+                renderAllPrices();
+                return;
+              }
+            } catch (_) {}
+          }
+        }
+
+        function setCurrencyAndRender(nextCur) {
+          if (!nextCur || !CURRENCY_SYMBOLS[nextCur]) return;
+          localStorage.setItem(STORAGE_CUR_KEY, nextCur);
+          renderAllPrices();
+        }
+
+        const curSelect = document.getElementById('global-currency-select');
+        if (curSelect) {
+          curSelect.addEventListener('change', (e) => {
+            setCurrencyAndRender(e.target.value);
+          });
+        }
+
+        document.querySelectorAll('[data-fx-pick]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const code = btn.getAttribute('data-fx-pick');
+            if (code) setCurrencyAndRender(code);
+          });
+        });
+
+        const langSwitch = document.getElementById('global-lang-switch');
+        if (langSwitch) {
+          langSwitch.addEventListener('click', (e) => {
+            if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+            const search = window.location.search || '';
+            const hash = window.location.hash || '';
+            if (!search && !hash) return;
+            e.preventDefault();
+            const baseHref = langSwitch.getAttribute('href') || '/';
+            window.location.href = baseHref + search + hash;
+          });
+        }
+
+        // Mobile Navigation Drawer
+        const menuToggle = document.getElementById('mobile-menu-toggle');
+        const menuClose = document.getElementById('mobile-menu-close');
+        const menuDrawer = document.getElementById('mobile-nav-drawer');
+        const menuBackdrop = document.getElementById('mobile-nav-backdrop');
+
+        function setMobileMenuOpen(open) {
+          if (!menuDrawer || !menuBackdrop) return;
+          menuDrawer.classList.toggle('open', open);
+          menuBackdrop.classList.toggle('open', open);
+          menuDrawer.setAttribute('aria-hidden', open ? 'false' : 'true');
+          if (menuToggle) menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+          document.body.classList.toggle('no-scroll', open);
+        }
+
+        if (menuToggle) menuToggle.addEventListener('click', () => setMobileMenuOpen(true));
+        if (menuClose) menuClose.addEventListener('click', () => setMobileMenuOpen(false));
+        if (menuBackdrop) menuBackdrop.addEventListener('click', () => setMobileMenuOpen(false));
+        if (menuDrawer) {
+          menuDrawer.querySelectorAll('a, button[data-open-inquiry], button[data-open-wechat]').forEach((el) => {
+            el.addEventListener('click', () => setMobileMenuOpen(false));
+          });
+        }
+
+        // Modals & Copy Actions
+        const wechatModal = document.getElementById('wechat-modal');
+        const inquiryModal = document.getElementById('inquiry-modal');
+        const copyWechatScriptBtn = document.getElementById('copy-wechat-script-btn');
+
+        function closeAllModals() {
+          wechatModal && wechatModal.classList.remove('open');
+          inquiryModal && inquiryModal.classList.remove('open');
+          document.body.classList.remove('no-scroll');
+        }
+
+        function buildWechatContextText(btn) {
+          const ctx = window.__watchDetailContext;
+          const title = (btn && btn.getAttribute('data-watch-title')) || (ctx && ctx.title) || '';
+          if (!title) return '';
+          const ref = (btn && btn.getAttribute('data-watch-ref')) || (ctx && ctx.referenceNumber) || '';
+          const sku = (btn && btn.getAttribute('data-watch-sku')) || (ctx && ctx.sku) || '';
+          const price = getWatchCurrentPriceLabel(ctx);
+          const url = (ctx && ctx.url) || window.location.href;
+          if (fxBootstrap.locale === 'zh') {
+            return (
+              '您好，我对官网这款腕表感兴趣，想咨询实拍与交易详情：\n' +
+              '型号：' + title +
+              (ref ? '\nRef：' + ref : '') +
+              (sku ? '\nSKU：' + sku : '') +
+              (price ? '\n当前参考价：' + price : '') +
+              '\n链接：' + url
+            );
+          }
+          return (
+            'Hello, I am interested in this timepiece:\n' +
+            'Timepiece: ' + title +
+            (ref ? '\nRef: ' + ref : '') +
+            (sku ? '\nSKU: ' + sku : '') +
+            (price ? '\nReference Price: ' + price : '') +
+            '\nLink: ' + url
+          );
+        }
+
+        function getWatchCurrentPriceLabel(ctx) {
+          if (!ctx) return '';
+          if (ctx.priceOnRequest) return fxBootstrap.labels.priceOnRequest;
+          const fx = window.__watchGalleryFx;
+          if (!fx || typeof fx.convertFromCny !== 'function') return '';
+          const cur = fx.currency || fxBootstrap.defaultCurrency || 'USD';
+          const amt = fx.convertFromCny(Number(ctx.priceCny || 0), cur);
+          const sym = (fx.symbols && fx.symbols[cur]) || '';
+          return sym + Math.round(amt).toLocaleString('en-US') + ' (' + cur + ')';
+        }
+
+        document.querySelectorAll('[data-open-wechat]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            if (!wechatModal) return;
+            const script = buildWechatContextText(btn);
+            if (copyWechatScriptBtn) {
+              if (script) {
+                copyWechatScriptBtn.hidden = false;
+                copyWechatScriptBtn.setAttribute('data-script', script);
+              } else {
+                copyWechatScriptBtn.hidden = true;
+                copyWechatScriptBtn.removeAttribute('data-script');
+              }
+            }
+            wechatModal.classList.add('open');
+            document.body.classList.add('no-scroll');
+          });
+        });
+
+        if (copyWechatScriptBtn) {
+          copyWechatScriptBtn.addEventListener('click', async () => {
+            const script = copyWechatScriptBtn.getAttribute('data-script') || '';
+            if (!script) return;
+            try {
+              await navigator.clipboard.writeText(script);
+              const prev = copyWechatScriptBtn.textContent;
+              copyWechatScriptBtn.textContent = fxBootstrap.labels.wechatScriptCopied;
+              setTimeout(() => {
+                copyWechatScriptBtn.textContent = prev;
+              }, 2200);
+            } catch (_) {}
+          });
+        }
+
+        let inquiryOpenedPerf = 0;
+
+        document.querySelectorAll('[data-open-inquiry]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            if (!inquiryModal) return;
+            inquiryOpenedPerf = typeof performance !== 'undefined' && performance.now ? performance.now() : 0;
+            const watchId = btn.getAttribute('data-watch-id') || '';
+            const watchSku = btn.getAttribute('data-watch-sku') || '';
+            const watchTitle = btn.getAttribute('data-watch-title') || '';
+            document.getElementById('inq-watch-id').value = watchId;
+            document.getElementById('inq-watch-sku').value = watchSku;
+            document.getElementById('inq-watch-title').value = watchTitle;
+            const heading = document.getElementById('inquiry-watch-heading');
+            if (heading && watchTitle) heading.textContent = watchTitle + (watchSku ? ' (' + watchSku + ')' : '');
+            const msgEl = document.getElementById('inq-message');
+            if (msgEl && !msgEl.value && watchTitle) {
+              msgEl.value =
+                fxBootstrap.locale === 'zh'
+                  ? '您好，我对这款 ' + watchTitle + (watchSku ? ' (SKU: ' + watchSku + ')' : '') + ' 感兴趣，请提供更多实拍细节与交易说明。'
+                  : 'Hello, I am interested in the ' + watchTitle + (watchSku ? ' (SKU: ' + watchSku + ')' : '') + '. Could you please share availability and wire details?';
+            }
+            const fb = document.getElementById('inq-feedback');
+            if (fb) fb.style.display = 'none';
+            inquiryModal.classList.add('open');
+            document.body.classList.add('no-scroll');
+          });
+        });
+
+        document.querySelectorAll('[data-close-modal]').forEach((btn) => {
+          btn.addEventListener('click', closeAllModals);
+        });
+
+        [wechatModal, inquiryModal].forEach((modal) => {
+          if (!modal) return;
+          modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeAllModals();
+          });
+        });
+
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') {
+            setMobileMenuOpen(false);
+            closeAllModals();
+          }
+        });
+
+        document.querySelectorAll('[data-copy-email]').forEach((btn) => {
+          btn.addEventListener('click', async () => {
+            try {
+              await navigator.clipboard.writeText(fxBootstrap.contactEmail);
+              const prev = btn.textContent;
+              btn.textContent = fxBootstrap.labels.emailCopied + ' (' + fxBootstrap.contactEmail + ')';
+              setTimeout(() => { btn.textContent = prev; }, 2200);
+            } catch (_) {
+              window.location.href = 'mailto:' + fxBootstrap.contactEmail;
+            }
+          });
+        });
+
+        document.querySelectorAll('[data-copy-wechat]').forEach((btn) => {
+          btn.addEventListener('click', async () => {
+            try {
+              await navigator.clipboard.writeText(fxBootstrap.wechatId);
+              const prev = btn.textContent;
+              btn.textContent = fxBootstrap.labels.wechatCopied;
+              setTimeout(() => { btn.textContent = prev; }, 2000);
+            } catch (_) {}
+          });
+        });
+
+        const inquiryForm = document.getElementById('global-inquiry-form');
+        if (inquiryForm) {
+          inquiryForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const submitBtn = document.getElementById('inq-submit-btn');
+            const fb = document.getElementById('inq-feedback');
+            const lastSubmitKey = 'watch_gallery_last_inquiry_ts_v1';
+            try {
+              const lastTs = Number(sessionStorage.getItem(lastSubmitKey) || 0);
+              if (lastTs && Date.now() - lastTs < 60000) {
+                fb.style.display = 'block';
+                fb.style.color = '#B84444';
+                fb.textContent = fxBootstrap.labels.modalRateLimited;
+                return;
+              }
+            } catch (_) {}
+
+            const fd = new FormData(inquiryForm);
+            const curFx = window.__watchGalleryFx;
+            const activeCur = (curFx && curFx.currency) || getSelectedCurrency();
+            const detailCtx = window.__watchDetailContext;
+            const watchIdVal = fd.get('watchId') ? Number(fd.get('watchId')) : null;
+            let priceDisplay = '';
+            if (detailCtx && watchIdVal && Number(detailCtx.id) === watchIdVal) {
+              priceDisplay = getWatchCurrentPriceLabel(detailCtx);
+            }
+            const customerEmail = String(fd.get('customerEmail') || '');
+            const watchTitle = String(fd.get('watchTitle') || '');
+            const endpoint = fxBootstrap.inquiryEndpointUrl || '';
+            const isFormspree = /formspree\.io/i.test(endpoint);
+
+            const formElapsedMs =
+              inquiryOpenedPerf && typeof performance !== 'undefined' && performance.now
+                ? Math.max(0, Math.round(performance.now() - inquiryOpenedPerf))
+                : 5000;
+
+            const payload = {
+              inquiryType: 'WATCH',
+              watchId: watchIdVal,
+              watchSku: String(fd.get('watchSku') || ''),
+              watchTitle,
+              customerName: String(fd.get('customerName') || ''),
+              customerEmail,
+              customerWhatsapp: String(fd.get('customerWhatsapp') || ''),
+              message: String(fd.get('message') || ''),
+              language: fxBootstrap.locale,
+              sourceUrl: window.location.href,
+              currency: activeCur,
+              priceDisplay,
+              hpField: String(fd.get('hpField') || ''),
+              formElapsedMs,
+              ...(isFormspree
+                ? {
+                    email: customerEmail,
+                    _subject: '[' + fxBootstrap.storeName + '] Inquiry: ' + (watchTitle || 'General'),
+                  }
+                : {}),
+            };
+
+            submitBtn.disabled = true;
+            submitBtn.textContent = fxBootstrap.labels.modalSubmitting;
+            fb.style.display = 'none';
+
+            try {
+              if (!endpoint) throw new Error('No inquiry endpoint configured');
+              const res = await fetch(endpoint, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+                body: JSON.stringify(payload),
+              });
+              const resJson = await res.json().catch(() => ({}));
+              if (!res.ok || resJson.ok === false) throw new Error('HTTP ' + res.status);
+              try {
+                sessionStorage.setItem(lastSubmitKey, String(Date.now()));
+              } catch (_) {}
+              fb.style.display = 'block';
+              fb.style.color = 'var(--status-available)';
+              fb.textContent = fxBootstrap.labels.modalSuccess;
+              inquiryForm.reset();
+            } catch (_) {
+              fb.style.display = 'block';
+              fb.style.color = '#B84444';
+              fb.textContent = fxBootstrap.labels.modalError;
+            } finally {
+              submitBtn.disabled = false;
+              submitBtn.textContent = fxBootstrap.labels.modalSubmit;
+            }
+          });
+        }
+
+        renderAllPrices();
+        syncDailyLiveRates();
+
+        // Cookieless, IP-free telemetry beacon (respects ?notrack=1 opt-out & 30-min dedupe)
+        (function sendPageViewBeacon() {
+          try {
+            var qParams = new URLSearchParams(window.location.search);
+            var ntParam = qParams.get('notrack');
+            if (ntParam === '1') localStorage.setItem('watch_gallery_notrack_v1', '1');
+            else if (ntParam === '0') localStorage.removeItem('watch_gallery_notrack_v1');
+            if (localStorage.getItem('watch_gallery_notrack_v1') === '1') return;
+          } catch (_) {}
+
+          var endpoint = fxBootstrap.analyticsEndpointUrl;
+          if (!endpoint) return;
+
+          var pathKey = window.location.pathname || '/';
+          try {
+            var dedupeRaw = sessionStorage.getItem('watch_gallery_pv_dedupe_v1');
+            var dedupeMap = dedupeRaw ? JSON.parse(dedupeRaw) : {};
+            var lastTs = Number(dedupeMap[pathKey] || 0);
+            if (lastTs && Date.now() - lastTs < 30 * 60 * 1000) return;
+            dedupeMap[pathKey] = Date.now();
+            sessionStorage.setItem('watch_gallery_pv_dedupe_v1', JSON.stringify(dedupeMap));
+          } catch (_) {}
+
+          var vid = '';
+          try {
+            vid = localStorage.getItem('watch_gallery_vid_v1') || '';
+            if (!vid) {
+              vid =
+                typeof crypto !== 'undefined' && crypto.randomUUID
+                  ? crypto.randomUUID()
+                  : Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10);
+              localStorage.setItem('watch_gallery_vid_v1', vid);
+            }
+          } catch (_) {
+            vid = 'anon-' + Math.random().toString(36).slice(2, 12);
+          }
+
+          var eid =
+            typeof crypto !== 'undefined' && crypto.randomUUID
+              ? crypto.randomUUID()
+              : Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10);
+
+          var refHost = '';
+          try {
+            if (document.referrer) {
+              var u = new URL(document.referrer);
+              if (u.host && u.host !== window.location.host) {
+                refHost = u.host;
+              }
+            }
+          } catch (_) {}
+
+          var tw = fxBootstrap.trackWatch || null;
+          var body = JSON.stringify({
+            eid: eid,
+            vid: vid,
+            pt: fxBootstrap.pageType || 'HOME',
+            p: pathKey,
+            wid: tw && tw.id ? tw.id : null,
+            sku: (tw && tw.sku) || '',
+            wsl: (tw && tw.slug) || '',
+            wt: (tw && tw.title) || '',
+            lg: fxBootstrap.locale || 'en',
+            cur: getSelectedCurrency(),
+            dev: window.innerWidth <= 860 ? 'mobile' : 'desktop',
+            ref: refHost,
+          });
+
+          window.setTimeout(function () {
+            try {
+              fetch(endpoint, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: body,
+                keepalive: true,
+              }).catch(function () {});
+            } catch (_) {}
+          }, 400);
+        })();
+      })();
+    })();</script> </body> </html>
